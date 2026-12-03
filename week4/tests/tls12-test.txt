@@ -1,0 +1,89 @@
+Connecting to 127.0.0.1
+depth=0 C=CM, ST=South West, L=Buea, O=Digisol, OU=Network Engineering , CN=digisol.test, emailAddress=brandontakang3@gmail.com
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 C=CM, ST=South West, L=Buea, O=Digisol, OU=Network Engineering , CN=digisol.test, emailAddress=brandontakang3@gmail.com
+verify return:1
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:C=CM, ST=South West, L=Buea, O=Digisol, OU=Network Engineering , CN=digisol.test, emailAddress=brandontakang3@gmail.com
+   i:C=CM, ST=South West, L=Buea, O=Digisol, OU=Network Engineering , CN=digisol.test, emailAddress=brandontakang3@gmail.com
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Nov 27 13:48:56 2026 GMT; NotAfter: Nov 27 13:48:56 2027 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIEJzCCAw+gAwIBAgIUfwTHxWBQ5ixZJ20/qQjm1L2kk8swDQYJKoZIhvcNAQEL
+BQAwgaIxCzAJBgNVBAYTAkNNMRMwEQYDVQQIDApTb3V0aCBXZXN0MQ0wCwYDVQQH
+DARCdWVhMRAwDgYDVQQKDAdEaWdpc29sMR0wGwYDVQQLDBROZXR3b3JrIEVuZ2lu
+ZWVyaW5nIDEVMBMGA1UEAwwMZGlnaXNvbC50ZXN0MScwJQYJKoZIhvcNAQkBFhhi
+cmFuZG9udGFrYW5nM0BnbWFpbC5jb20wHhcNMjYxMTI3MTM0ODU2WhcNMjcxMTI3
+MTM0ODU2WjCBojELMAkGA1UEBhMCQ00xEzARBgNVBAgMClNvdXRoIFdlc3QxDTAL
+BgNVBAcMBEJ1ZWExEDAOBgNVBAoMB0RpZ2lzb2wxHTAbBgNVBAsMFE5ldHdvcmsg
+RW5naW5lZXJpbmcgMRUwEwYDVQQDDAxkaWdpc29sLnRlc3QxJzAlBgkqhkiG9w0B
+CQEWGGJyYW5kb250YWthbmczQGdtYWlsLmNvbTCCASIwDQYJKoZIhvcNAQEBBQAD
+ggEPADCCAQoCggEBANja+YtfqR6+DiBjjSr77lmakKezf07QGLGHC2RK8O5DN2Mj
+5VYyy5gGu2AY+byQOoCu9aEBENOLBC2Ye9NucCxloIdL/DL+Q7UL4RlvpuWPgTYi
+sVZBURfjMwBHlakfwXy8a2m021BSCV5IldJtczOg7k0EP7ik3/PXK18Uz5YdUejd
+LvlTF/ue+A6XRED7t5iocvYSZC0pGfY2PJ9TazyjpuYAo+hEnwmHCC2/1HSZxbll
+yI3zMMruedCl8R/SJtRvdv7f1pKiw+DczeBqSKVftA3rDnfBKvSrvME/RmNW59aE
+B+C0I1U/wfXQ26rjFKkKXg+m01q3CFaFo6gND58CAwEAAaNTMFEwHQYDVR0OBBYE
+FO2MKsTEwpryu+x9UXgkNSHcRAzEMB8GA1UdIwQYMBaAFO2MKsTEwpryu+x9UXgk
+NSHcRAzEMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAEZDEZ6L
+D8FLc4+7NwRTh0b3F49PCyLhr9Pbha5xWAmPI29uRbPU+ToWc3YHRWK7xKa7/kG0
+zo5q8ax62ZZS2+LHQW+KXVqum3po3sMFq6WfJyvnZPMZqDAKcQA5YZCyJWrSZA/V
+5kdNStmLkGTSjnhkZJUdzYMi3b0eb13NzZMHWxrOBGx+nR5iK4hjdJtxGLwOwyS+
+Fwvh+UqsUnk9qYm/wJSYG6OjiODu72i0qtgupqQxOC1Q+777GdJMEnjwrCn7tIXA
+5Ns0ExtrozT7T9KMdcs0aZb7ocJG8liL9r89KX856IBYs09/jPPxGQVAhLlCHunX
+vJNaS15Ni6X4Kwc=
+-----END CERTIFICATE-----
+subject=C=CM, ST=South West, L=Buea, O=Digisol, OU=Network Engineering , CN=digisol.test, emailAddress=brandontakang3@gmail.com
+issuer=C=CM, ST=South West, L=Buea, O=Digisol, OU=Network Engineering , CN=digisol.test, emailAddress=brandontakang3@gmail.com
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 1744 bytes and written 305 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+Protocol: TLSv1.2
+Server public key is 2048 bit
+Secure Renegotiation IS supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+SSL-Session:
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-RSA-AES256-GCM-SHA384
+    Session-ID: 8609627A62A9460F5B4D3139259D95BE004ADFF3FDDB89E6AD53C64F518714C9
+    Session-ID-ctx: 
+    Master-Key: 6D144DC7F46B0C194BB2AAA6C9A4E0A9D9DBE4BB0CD20DACE0638B79E3457E5FCAE2B1658342F9F46A1C1939C50E8805
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 15 5b e8 d8 45 48 aa e0-7f 79 d5 c9 22 69 d5 48   .[..EH...y.."i.H
+    0010 - 13 5b 8b ff 3d a7 d8 f8-45 e7 4b dc dd e1 ac e7   .[..=...E.K.....
+    0020 - 2a 57 cf 50 02 e0 4d 4c-fe b9 3a b5 3b ed b0 01   *W.P..ML..:.;...
+    0030 - c5 6d 80 2d a6 bd 01 df-96 f5 ab 28 cf 47 e2 67   .m.-.......(.G.g
+    0040 - 24 10 8f ac d7 9f db fc-8a 1f 79 f8 41 78 cd fa   $.........y.Ax..
+    0050 - 05 3f 09 69 7b fc 50 2a-89 d1 2a ff 6e 47 02 a0   .?.i{.P*..*.nG..
+    0060 - 36 47 a6 2c 4a 43 fa 8c-2d 7c 48 3c bc 64 7b c8   6G.,JC..-|H<.d{.
+    0070 - 1b 67 95 4a e9 89 77 2a-8f 8a e5 e4 bc d8 4e 9c   .g.J..w*......N.
+    0080 - 0c 2d 45 9c b4 4d 51 39-7d c3 60 85 e4 04 3b 97   .-E..MQ9}.`...;.
+    0090 - 1e 33 8b fe f1 41 ad 58-8b 96 1b d0 d8 17 f0 32   .3...A.X.......2
+    00a0 - f5 39 15 66 2c 24 07 7b-b7 61 c2 32 06 c0 44 eb   .9.f,$.{.a.2..D.
+    00b0 - cf f6 01 ce bf 7a 1b f1-e1 64 28 8a c5 87 3e 44   .....z...d(...>D
+    00c0 - 58 0b c9 df 13 fa 46 ad-75 c9 8f ba 5e 9c fe 23   X.....F.u...^..#
+
+    Start Time: 1796296383
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: yes
+---
+DONE
