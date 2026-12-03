@@ -1,54 +1,27 @@
-# Digisol Week 4 - Nginx Load Balancing and Hardening
+# Digisol Network & Cloud Engineering Internship
 
-## Project overview
-This project implements an Nginx gateway distributing HTTPS requests
-across three Flask backend services on one Ubuntu EC2 instance.
+## Overview
+A practical internship focused on network engineering,
+Linux administration, cloud infrastructure, automation,
+deployment, monitoring, and security.
 
-## Backend services
-- Backend-1: 127.0.0.1:5001
-- Backend-2: 127.0.0.1:5002
-- Backend-3: 127.0.0.1:5003
+## Environment
+- Operating system: Ubuntu 24.04 LTS on WSL 2
+- Version control: Git and GitHub
+- Networking tools: curl, dig, ip, ping, traceroute, tcpdump
 
-## Load balancing methods
-- Round robin
-- Weighted load balancing
-- Least connections
-- IP hash (sticky sessions)
+## Project Structure
+- linux/ — Linux administration practice
+- networking/ — Networking labs and troubleshooting
+- nginx/ — Web server and reverse proxy projects
+- aws/ — Cloud infrastructure labs
+- terraform/ — Infrastructure as Code
+- automation/ — Automation scripts
+- documentation/ — Notes and project documentation
 
-## Health checks and failover
-The upstream configuration uses max_fails=2 and fail_timeout=10s.
-Nginx Open Source uses passive health checks. Backend failure was
-tested by stopping one service and checking that traffic continued
-through the remaining services.
-
-## Security
-- TLS 1.2 and TLS 1.3
-- Nginx version hiding
-- X-Content-Type-Options
-- X-Frame-Options
-- Referrer-Policy
-- Strict-Transport-Security
-- Request rate limiting using limit_req
-- HTTP 429 rate-limit rejection
-
-## TLS test results
-TLS 1.2 negotiated using ECDHE-RSA-AES256-GCM-SHA384.
-TLS 1.3 negotiated using TLS_AES_256_GCM_SHA384.
-The certificate is self-signed, so verification code 18 is expected.
-SSL Labs public testing was not performed because digisol.test is
-a local hostname rather than a public domain.
-
-## Architecture
-The client connects to Nginx over HTTPS on port 443. Nginx distributes
-requests to three Flask backends on ports 5001, 5002 and 5003.
-
-See docs/architecture.md for the diagram.
-
-## Configuration
-- configs/load-balancer.conf
-- configs/app.py
-- tests/ (test evidence)
-
-## Validation
-Run sudo nginx -t to validate the configuration.
-Run sudo systemctl reload nginx to reload Nginx.
+## Progress
+- [x] Set up Linux environment
+- [x] Install networking tools
+- [x] Initialize Git repository
+- [x] Connect local repository to GitHub
+- [ ] Complete first networking lab
